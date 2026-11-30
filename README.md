@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Guillaume 👋</h1>
 <p align="center">
-  <b>Senior Front-End Developer · Tech Lead</b><br/>
-  Angular · React · React Native · TypeScript<br/>
+  <b>Senior Front-End Developer</b><br/>
+  React · React Native · TypeScript<br/>
   📍 Lille, France · <b>Open to freelance missions</b>
 </p>
 
