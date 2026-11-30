@@ -1,19 +1,45 @@
-<h1 align="center">Hi 👋, I'm Guillaume</h1>
-<h3 align="center">Full-Stack developer</h3>
-
-- 🌱 I’m currently learning **NestJS and Python**
-
-- 💬 Ask me about **React, Mobile dev, graphs, and motorsports !**
-
-- 📫 How to reach me **guillaume.bellamy04@gmail.com**
-
-- ⚡ Fun fact **I love modding games more than playing them.**
-
-- ➡️ I'm currently working on mobile apps and a lot of fun stuff !
-
-- 🍃 Check out what I've been working on at https://terrawatch.fr/ !
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/guillaume-bellamy/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/guillaume-bellamy/" height="30" width="40" /></a>
+<h1 align="center">Hi, I'm Guillaume 👋</h1>
+<p align="center">
+  <b>Senior Front-End Developer</b><br/>
+  React · React Native · TypeScript<br/>
+  📍 Lille, France · <b>Open to freelance missions</b>
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/guillaume-bellamy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://terrawatch.fr/"><img src="https://img.shields.io/badge/TerraWatch-2E7D32?style=for-the-badge&logo=leaflet&logoColor=white" alt="TerraWatch"/></a>
+  <a href="mailto:guillaume.bellamy04@gmail.com"><img src="https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+---
+
+### 👨‍💻 About me
+
+Front-end developer for **8 years**, across web and mobile. I use AI assistants (Claude Code, GitHub Copilot) as part of my daily workflow to ship faster without cutting corners on code quality.
+
+Most of my professional work lives in private company repositories, so this profile only shows a small part of it.
+
+### 🍃 Side project: [TerraWatch](https://terrawatch.fr/)
+
+A civic mobile app to **report and clean up illegal dumping sites**. Solo project, in beta since March 2026.
+
+- 🗺️ Clustered map, geolocated push notifications, teams with real-time chat, gamification
+- 📱 **React Native / Expo**, TypeScript, Zustand, TanStack Query
+- 🗄️ **Supabase** (PostgreSQL / PostGIS, RLS, Edge Functions) and a **Next.js** back-office
+- ✅ Jest & pgTAP tests, GitHub Actions CI, Sentry monitoring, FR / EN i18n
+- 🤖 Designed and built with Claude Code
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,vue,angular,nextjs,materialui,tailwind,redux&theme=dark" alt="React, TypeScript, JavaScript, Vue, Angular, Next.js, Material UI, Tailwind, Redux"/><br/>
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,githubactions,jenkins,jest,python,lua,godot&theme=dark" alt="Supabase, PostgreSQL, GitHub Actions, Jenkins, Jest, Python, Lua, Godot"/>
+</p>
+
+### 🏁 Outside of work
+
+Into **aviation, motorsport and engineering**. Tabletop role-player and gamer at heart, and I'd rather **mod a game than play it**: Lua scripts for FiveM, plus mods and scripts for various games.
+
+### 📫 Get in touch
+
+Have a project or a freelance mission in mind? Reach me on [LinkedIn](https://www.linkedin.com/in/guillaume-bellamy/) or by [email](mailto:guillaume.bellamy04@gmail.com).
