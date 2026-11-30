@@ -32,7 +32,7 @@ A civic mobile app to **report and clean up illegal dumping sites**. Solo projec
 ### 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=angular,react,ts,js,vue,nextjs,materialui,tailwind,redux&theme=dark" alt="Angular, React, TypeScript, JavaScript, Vue, Next.js, Material UI, Tailwind, Redux"/><br/>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,vue,angular,nextjs,materialui,tailwind,redux&theme=dark" alt="React, TypeScript, JavaScript, Vue, Angular, Next.js, Material UI, Tailwind, Redux"/><br/>
   <img src="https://skillicons.dev/icons?i=supabase,postgres,githubactions,jenkins,jest,python,lua,godot&theme=dark" alt="Supabase, PostgreSQL, GitHub Actions, Jenkins, Jest, Python, Lua, Godot"/>
 </p>
 
